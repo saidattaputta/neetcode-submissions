@@ -33,6 +33,8 @@ This repository is synchronized practice material. It is not presented as a cura
 
 Manage repository synchronization through [NeetCode GitHub Sync](https://neetcode.io/profile/github).
 
-## Author
+---
 
-Sai Datta Putta
+**Sai Datta Putta**
+
+[LinkedIn](https://www.linkedin.com/in/sai-datta-putta/)
